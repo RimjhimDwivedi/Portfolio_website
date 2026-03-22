@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rimjhim Dwivedi | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --bg-card: #1e293b;
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --accent-blue: #38bdf8;
+            --border-color: #334155;
+        }
+
+        body {
+            margin: 0;
+            background-color: var(--bg-dark);
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar */
+        nav {
+            position: fixed;
+            top: 0; width: 100%;
+            display: flex; justify-content: center; gap: 30px;
+            padding: 20px 0;
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+            z-index: 1000;
+        }
+
+        nav a {
+            color: var(--text-secondary);
+            text-decoration: none; font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--accent-blue); }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            display: flex; flex-direction: column;
+            justify-content: center; align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+            padding: 0 20px;
+        }
+
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; }
+        .hero h1 span { color: var(--accent-blue); }
+        .hero p { font-size: 1.2rem; color: var(--text-secondary); max-width: 600px; }
+
+        /* Sections General */
+        section { padding: 80px 10% 40px; }
+        h2 { font-size: 2rem; border-left: 4px solid var(--accent-blue); padding-left: 15px; margin-bottom: 30px; }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: var(--bg-card);
+            padding: 20px; text-align: center;
+            border-radius: 12px; border: 1px solid var(--border-color);
+            transition: 0.3s ease; font-weight: 600;
+        }
+
+        .skill-card:hover {
+            border-color: var(--accent-blue);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        /* Project & Achievement Cards */
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .info-card {
+            background: var(--bg-card);
+            padding: 25px; border-radius: 15px;
+            border: 1px solid var(--border-color);
+        }
+
+        .info-card h3 { color: var(--accent-blue); margin-top: 0; }
+        .info-card p { color: var(--text-secondary); font-size: 0.95rem; }
+
+        footer { text-align: center; padding: 40px; color: var(--text-secondary); border-top: 1px solid var(--border-color); }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Certificates</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Hi, I'm <span>Rimjhim Dwivedi</span> 👋</h1>
+        <p>B.Tech CSE Student | Full-Stack Enthusiast | Aspiring Software Developer</p>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a passionate developer focusing on building functional and user-friendly web applications. With a strong foundation in Java and Python, I am currently exploring the MERN stack (Node.js, Express) to create scalable solutions.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">HTML5 & CSS3</div>
+            <div class="skill-card">JavaScript (ES6+)</div>
+            <div class="skill-card">Node.js</div>
+            <div class="skill-card">Express.js</div>
+            <div class="skill-card">Java</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">SQL (MySQL)</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Major Projects</h2>
+        <div class="card-container">
+            <div class="info-card">
+                <h3>E-commerce Web App</h3>
+                <p>An Amazon-style platform featuring product listings, a functional shopping cart, and a responsive UI built with HTML, CSS, and JavaScript.</p>
+            </div>
+            <div class="info-card">
+                <h3>Portfolio Website</h3>
+                <p>A personal showcase of skills and projects, integrated with a Node.js backend to handle contact inquiries.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements">
+        <h2>Certifications</h2>
+        <div class="card-container">
+            <div class="info-card">
+                <h3>Deloitte Virtual Experience</h3>
+                <p>Completed a simulation focused on Data Analytics, using SQL to solve business problems and provide insights.</p>
+            </div>
+            <div class="info-card">
+                <h3>IBM Technical Certification</h3>
+                <p>Specialized training in Machine Learning and AI fundamentals, including data preprocessing and model building.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Rimjhim Dwivedi | Designed with ❤️</p>
+    </footer>
+
+</body>
+</html>
